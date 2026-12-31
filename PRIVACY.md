@@ -18,7 +18,7 @@ When you host or join a local room, your player name, token, colour and moves ar
 
 A local room can have a group chat and a voice chat. The host of the room can turn them off. Messages go over the Wi-Fi or hotspot to the host’s phone, which passes them to the players in that room; voices go straight between the players’ devices. Nothing is recorded or saved, nothing reaches the developer, and messages are gone when the game ends. The microphone is used only after you tap it and agree to the chat rules.
 
-If you report a message or a player, the report goes to the host of the room, with your name, the reason and the reported message, and is gone when the room closes. It goes to the developer only if you choose to write an email. If you block a player, that is kept on your device for that game.
+If you report a message or a player, the report goes to the host of the room, with your name, the reason and the reported message, and is gone when the room closes. It goes to the developer only if you choose to write an email. If you block a player, that is kept on your device only, and works until the room closes.
 
 ## Internet
 
