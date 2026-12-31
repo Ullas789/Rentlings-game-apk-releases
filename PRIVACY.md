@@ -1,0 +1,31 @@
+# Rentlings privacy policy
+
+Last changed: 31 December 2026. This covers the Rentlings Android app and the game in a browser.
+
+## In short
+
+Rentlings has no accounts, no ads, no analytics and no tracking. The developer does not collect, receive, sell or share any information about you.
+
+## What stays on your device
+
+The player names you type, your saved games, profiles, card decks and settings are kept on your device only. A profile PIN, if you set one, is kept there too. On Android they are part of the phone’s own backup if you have that turned on; Google handles that backup under your Google account. Delete them in the game, by clearing the app’s data, or by uninstalling the app.
+
+## Local rooms
+
+When you host or join a local room, your player name, token, colour and moves are sent straight to the other players’ devices over your own Wi-Fi or hotspot. They do not pass over the internet or through a server of ours. The host’s phone keeps the room until it is closed. The host also sees the Wi-Fi address of a device that asks to join, in a list that is gone when the room closes.
+
+## Chat and voice
+
+A local room can have a group chat and a voice chat, when its host turns them on. Messages and voices go only to the players in that room, straight between the devices. They are not recorded, never reach the developer, and are gone when the game ends. The microphone is used only after you tap it.
+
+## Internet
+
+The Google Play version is updated by Google Play. A copy of the app installed directly, not from Google Play, looks once a day for a newer version on GitHub; like any website, GitHub sees the address the request comes from. Nothing about you or your games is sent.
+
+## Children
+
+The game collects nothing from anyone, children included.
+
+## Questions
+
+Ask on the [Rentlings page on GitHub](https://github.com/Ullas789/rentlings-releases/issues). What you write there is public. If this policy changes, the new text and its date appear here.
