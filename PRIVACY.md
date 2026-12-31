@@ -4,7 +4,7 @@ Last changed: 31 December 2026. This covers the Rentlings Android app and the ga
 
 ## In short
 
-Rentlings has no accounts, no ads, no analytics and no tracking. The developer does not collect, receive, sell or share any information about you.
+Rentlings has no accounts, no ads, no analytics and no tracking. The app sends nothing about you to the developer, and the developer does not sell or share any information about you.
 
 ## What stays on your device
 
@@ -28,4 +28,4 @@ The game collects nothing from anyone, children included.
 
 ## Questions
 
-Ask on the [Rentlings page on GitHub](https://github.com/Ullas789/rentlings-releases/issues). What you write there is public. If this policy changes, the new text and its date appear here.
+Write to [peoplesupport789@gmail.com](mailto:peoplesupport789@gmail.com). If you write, the developer gets your email address and what you wrote, and uses them only to answer you. If this policy changes, the new text and its date appear here.
